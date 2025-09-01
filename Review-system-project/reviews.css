@@ -1,0 +1,74 @@
+# Add hidden class for hiding elements
+.hidden {
+    display: none !important;
+}
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f7f7f7;
+    margin: 0;
+    padding: 0;
+}
+
+.review-container {
+    max-width: 350px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+    padding: 32px 24px 24px 24px;
+    text-align: center;
+}
+
+.star-circle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.stars {
+    margin: 16px 0;
+}
+
+.star {
+    font-size: 2rem;
+    color: #e4e4e4;
+    cursor: pointer;
+    transition: color 0.2s;
+    margin: 0 4px;
+    outline: none;
+}
+.star.selected, .star:hover, .star:focus {
+    color: #FC7614;
+}
+
+textarea {
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    padding: 8px;
+    margin-bottom: 16px;
+    resize: vertical;
+    font-size: 1rem;
+}
+
+button#submit-review {
+    background: #FC7614;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 24px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+button#submit-review:hover {
+    background: #d45d0a;
+}
+
+#thankyou-message {
+    display: none;
+    margin-top: 24px;
+    color: #FC7614;
+}
+}
